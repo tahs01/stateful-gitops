@@ -1,0 +1,17 @@
+replicaCount: 1
+image:
+  repository: nginx
+  tag: latest
+service:
+  type: ClusterIP
+  port: 80
+serviceAccount:
+  create: true
+ingress:
+  enabled: false
+autoscaling:
+  enabled: false
+resources: {}
+nodeSelector: {}
+tolerations: []
+affinity: {}
